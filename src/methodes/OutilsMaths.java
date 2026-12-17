@@ -40,7 +40,7 @@ public class OutilsMaths {
     }
 
     static int max3(int a, int b, int c){
-        return max (a, max(b,c));
+        return max3(a, b, c);
 
     }
 
@@ -65,10 +65,8 @@ public class OutilsMaths {
 
     }
 
-    static boolean estPalindrome(int nombre){
-        int original=nombre;
-        return inverser(nombre)==original;
-
+    static boolean estPalindrome(int nombre) {
+        return inverser(nombre) == nombre;
     }
 
 
