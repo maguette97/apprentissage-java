@@ -1,3 +1,5 @@
+package algo;
+
 public class SommePairs {
     public static void main(String[] args) {
 

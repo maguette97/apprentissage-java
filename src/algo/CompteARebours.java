@@ -1,3 +1,5 @@
+package algo;
+
 public class CompteARebours {
     public static void main(String[] args){
         int i=10;

@@ -1,3 +1,5 @@
+package algo;
+
 public class Pgcd {
     public static void main (String[] args){
 

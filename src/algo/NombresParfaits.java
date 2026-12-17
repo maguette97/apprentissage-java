@@ -1,3 +1,5 @@
+package algo;
+
 public class NombresParfaits {
     public static void main(String[] args) {
 

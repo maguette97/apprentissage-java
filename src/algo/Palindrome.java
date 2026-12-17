@@ -1,3 +1,5 @@
+package algo;
+
 public class Palindrome {
     public static void main(String[] args){
         int nombre = 12321;
