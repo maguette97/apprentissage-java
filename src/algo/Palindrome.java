@@ -11,8 +11,6 @@ public class Palindrome {
             resultat = resultat * 10 + chiffre;
             nombre = nombre / 10;
 
-            System.out.print(resultat+ " ");
-
         }
         if (resultat == original) {
             System.out.print(" oui");
