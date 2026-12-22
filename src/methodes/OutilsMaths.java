@@ -39,9 +39,8 @@ public class OutilsMaths {
         }
     }
 
-    static int max3(int a, int b, int c){
-        return max3(a, b, c);
-
+    static int max3(int a, int b, int c) {
+        return max(a, max(b, c));
     }
 
     static long factorielle(int n){
