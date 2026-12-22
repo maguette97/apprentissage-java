@@ -12,14 +12,13 @@ public class OutilsMaths {
         int b = 2;
         int c = 7;
         int max = max(a,b);
-        int max3 = max (a, max(b,c));
+        int resultatMax3 = max3(a, b, c);
 
         System.out.println("Le plus grand est :"+max);
-        System.out.println("Le plus grand est :"+max3);
+        System.out.println("Le plus grand des trois est : " + resultatMax3);
         System.out.println(n + "! = " + factorielle(n));
 
         int nombre=12321;
-        int original = nombre;
         boolean estPalindrome=estPalindrome(nombre);
         System.out.println(inverser(nombre));
         System.out.println(estPalindrome);
@@ -46,6 +45,7 @@ public class OutilsMaths {
     }
 
     static int max3(int a, int b, int c) {
+
         return max(a, max(b, c));
     }
 
@@ -67,12 +67,12 @@ public class OutilsMaths {
             nombre = nombre / 10;
         }
         return resultat;
-
     }
 
     static boolean estPalindrome(int nombre) {
         return inverser(nombre) == nombre;
     }
+
     static void afficherTriangle(int hauteur){
         String etoile = "*";
         for (int ligne = 1; ligne <= hauteur; ligne++) {
@@ -80,12 +80,8 @@ public class OutilsMaths {
             for (int colonne = 1; colonne <= ligne; colonne++) {
                 System.out.print(etoile);
             }
-
             System.out.println();
         }
 
     }
-
-
-
 }
