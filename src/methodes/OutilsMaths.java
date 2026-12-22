@@ -24,6 +24,12 @@ public class OutilsMaths {
         System.out.println(inverser(nombre));
         System.out.println(estPalindrome);
 
+        afficherTriangle(3);
+
+        System.out.println();
+
+        afficherTriangle(5);
+
 
     }
     static boolean estPair (int n){
@@ -66,6 +72,18 @@ public class OutilsMaths {
 
     static boolean estPalindrome(int nombre) {
         return inverser(nombre) == nombre;
+    }
+    static void afficherTriangle(int hauteur){
+        String etoile = "*";
+        for (int ligne = 1; ligne <= hauteur; ligne++) {
+
+            for (int colonne = 1; colonne <= ligne; colonne++) {
+                System.out.print(etoile);
+            }
+
+            System.out.println();
+        }
+
     }
 
 
