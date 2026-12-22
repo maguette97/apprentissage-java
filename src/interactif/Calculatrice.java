@@ -6,7 +6,6 @@ public class Calculatrice {
 
     public static void main(String[] args){
         Scanner clavier = new Scanner(System.in);
-        double resultat=0;
 
         System.out.print("Donner le premier nombre : ");
         double premierNombre = clavier.nextDouble();
@@ -17,27 +16,28 @@ public class Calculatrice {
         String operateur = clavier.nextLine();
 
         if (operateur.equals("+")) {
-            resultat = premierNombre + deuxiemeNombre;
+            double resultat = premierNombre + deuxiemeNombre;
             System.out.println("Le resultat est " + resultat);
         } else if (operateur.equals("-")) {
-            resultat = premierNombre - deuxiemeNombre;
+            double resultat = premierNombre - deuxiemeNombre;
             System.out.println("Le resultat est " + resultat);
         } else if (operateur.equals("*")) {
-            resultat = premierNombre * deuxiemeNombre;
+            double resultat = premierNombre * deuxiemeNombre;
             System.out.println("Le resultat est " + resultat);
         }
         else if (operateur.equals("/")) {
 
             if (deuxiemeNombre==0){
-                System.out.print("Mettez un nombre different de 0");
+                System.out.println("Mettez un nombre different de 0");
             }
             else{
-                resultat = premierNombre / deuxiemeNombre;
+                double resultat = premierNombre / deuxiemeNombre;
                 System.out.println("Le resultat est " + resultat);
             }
         }
         else {
             System.out.println("Operateur inconnu");
         }
+        clavier.close();
     }
 }

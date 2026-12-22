@@ -11,7 +11,7 @@ public class SaisieControlee {
         do {
             System.out.print("Donne une note entre 0 et 20 : ");
             saisie = clavier.nextInt();
-        } while (saisie < 1 || saisie > 20);
+        } while (saisie < 0 || saisie > 20);
 
         System.out.println("Merci, tu as donné " + saisie);
     }

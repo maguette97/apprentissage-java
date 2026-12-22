@@ -1,7 +1,5 @@
 package interactif;
 
-import java.util.Objects;
-import java.util.Random;
 import java.util.Scanner;
 
 public class Salutation {
