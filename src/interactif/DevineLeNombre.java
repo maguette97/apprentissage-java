@@ -8,7 +8,6 @@ public class DevineLeNombre {
     public static void main(String[] args){
         Random hasard = new Random();
         Scanner clavier = new Scanner(System.in);
-
         int nombreSecret = hasard.nextInt(100) + 1;
         int nombreEssais=0;
         int proposition=0;
